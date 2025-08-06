@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fotogoats - Fotografia Artystyczna</title>
+    <meta name="description" content="Portfolio fotografa artystycznego. Odkryj unikalne projekty, portrety i fotografie reportażowe.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&family=Josefin+Sans:wght@600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js" defer></script>
+    <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js" defer></script>
+
+    <script src="script.js" defer></script>
+</head>
+<body class="is-loading">
+
+    <div class="loader">
+        <div class="loader-logo-wrapper">
+            <h1 class="loader-logo">foto<span class="logo-accent">goats</span></h1>
+        </div>
+        <div class="loader-bg loader-bg-left"></div>
+        <div class="loader-bg loader-bg-right"></div>
+    </div>
+
+    <header class="main-header" id="main-header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">foto<span class="logo-accent">goats</span></a>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#projects">Projekty</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">O mnie</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger-button" aria-label="Otwórz menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav-panel">
+        <nav>
+            <ul>
+                <li><a href="#projects">Projekty</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">O mnie</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <main id="main-content">
+        <section id="hero" class="hero-section">
+            <div class="hero-background"></div>
+            <div class="container">
+                <h1 class="hero-title">Sztuka uchwycenia chwili.</h1>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section content-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Wybrane Projekty</h2>
+                    <p>Poniżej znajdziesz kilka wybranych kampanii i projektów komercyjnych. Każdy z nich to osobna historia opowiedziana obrazem. Kliknij, aby dowiedzieć się więcej.</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card fade-in">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <img src="https://picsum.photos/seed/urban/800/600" alt="Projekt Urban Silence">
+                                <div class="project-card-content">
+                                    <h4>Urban Silence</h4>
+                                    <p>Kampania dla marki odzieżowej, eksplorująca kontrasty między modą a surową architekturą.</p>
+                                    <span class="card-button">Dowiedz się więcej</span>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h4>Urban Silence</h4>
+                                <p>Celem projektu było uchwycenie momentów ciszy w sercu tętniącego życiem miasta. Kampania podkreśla, jak wysokiej jakości ubrania pozwalają odnaleźć własną przestrzeň w miejskim zgiełku. Pełna sesja wizerunkowa i lookbook.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card fade-in">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <img src="https://picsum.photos/seed/coffee/800/600" alt="Projekt dla palarni kawy">
+                                <div class="project-card-content">
+                                    <h4>Aromat Rzemiosła</h4>
+                                    <p>Sesja wizerunkowa dla lokalnej palarni kawy, skupiona na pasji tworzenia idealnego napoju.</p>
+                                    <span class="card-button">Dowiedz się więcej</span>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h4>Aromat Rzemiosła</h4>
+                                <p>Współpraca z palarnią kawy 'The Grind' polegała na stworzeniu serii zdjęć, które oddają rzemieślniczy charakter ich produktów. Skupiliśmy się na detalach, fakturze ziaren i autentyczności procesu palenia, aby podkreślić unikalny smak i aromat.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card fade-in">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <img src="https://picsum.photos/seed/watch/800/600" alt="Projekt dla marki zegarków">
+                                <div class="project-card-content">
+                                    <h4>Czas w Detalu</h4>
+                                    <p>Fotografia produktowa dla luksusowej marki zegarków, podkreślająca precyzję wykonania.</p>
+                                    <span class="card-button">Dowiedz się więcej</span>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h4>Czas w Detalu</h4>
+                                <p>Precyzyjna sesja produktowa typu 'packshot' oraz zdjęcia wizerunkowe dla marki 'Aeterna'. Wykorzystaliśmy oświetlenie studyjne i technikę focus-stackingu, aby oddać każdy, nawet najmniejszy detal i luksusowy charakter produktu.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card fade-in">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <img src="https://picsum.photos/seed/nature/800/600" alt="Projekt Natura w Detalu">
+                                <div class="project-card-content">
+                                    <h4>Natura w Detalu</h4>
+                                    <p>Seria artystycznych fotografii krajobrazu, skupiona na minimalistycznych formach i grze światła.</p>
+                                    <span class="card-button">Dowiedz się więcej</span>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h4>Natura w Detalu</h4>
+                                <p>Projekt autorski, będący próbą uchwycenia esencji natury poprzez skupienie się na jej najmniejszych elementach. Gra światła, cienia i tekstur tworzy abstrakcyjne, niemal malarskie kompozycje, które zapraszają do kontemplacji.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="portfolio" class="portfolio-section content-section">
+            <div class="container">
+                <h2 class="section-title">Portfolio</h2>
+                <div class="filter-buttons">
+                    <button class="active" data-filter="*">Wszystko</button>
+                    <button data-filter=".portret">Portret</button>
+                    <button data-filter=".moda">Moda</button>
+                    <button data-filter=".krajobraz">Krajobraz</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="grid-item portret">
+                        <a href="https://picsum.photos/seed/p1/1200/1800" data-title="Projekt Portretowy A" data-camera="Canon EOS 5D Mark IV" data-lens="EF 85mm f/1.2L II USM" data-settings="f/1.4, 1/1000s, ISO 100"><img src="https://picsum.photos/seed/p1/400/600" alt="Męski portret"><div class="grid-item-overlay"><h3>Projekt Portretowy A</h3></div></a>
+                    </div>
+                    <div class="grid-item moda">
+                        <a href="https://picsum.photos/seed/m1/1200/1800" data-title="Edytorial Modowy B" data-camera="Sony A7R V" data-lens="FE 50mm f/1.2 GM" data-settings="f/1.8, 1/2000s, ISO 100"><img src="https://picsum.photos/seed/m1/400/600" alt="Zdjęcie modowe"><div class="grid-item-overlay"><h3>Edytorial Modowy B</h3></div></a>
+                    </div>
+                    <div class="grid-item krajobraz">
+                        <a href="https://picsum.photos/seed/k1/1800/1200" data-title="Krajobraz C" data-camera="Nikon D850" data-lens="AF-S 14-24mm f/2.8G" data-settings="f/11, 1/125s, ISO 64"><img src="https://picsum.photos/seed/k1/600/400" alt="Krajobraz górski"><div class="grid-item-overlay"><h3>Krajobraz C</h3></div></a>
+                    </div>
+                    <div class="grid-item portret">
+                        <a href="https://picsum.photos/seed/p2/1200/1800" data-title="Projekt Portretowy D" data-camera="Fujifilm GFX 100S" data-lens="GF 110mm f/2 R LM WR" data-settings="f/2.0, 1/500s, ISO 200"><img src="https://picsum.photos/seed/p2/400/600" alt="Artystyczny portret kobiety"><div class="grid-item-overlay"><h3>Projekt Portretowy D</h3></div></a>
+                    </div>
+                    <div class="grid-item moda">
+                        <a href="https://picsum.photos/seed/m2/1800/1200" data-title="Kampania Modowa E" data-camera="Canon EOS R5" data-lens="RF 28-70mm f/2L USM" data-settings="f/2.2, 1/1600s, ISO 100"><img src="https://picsum.photos/seed/m2/600/400" alt="Zdjęcie modowe w miejskim stylu"><div class="grid-item-overlay"><h3>Kampania Modowa E</h3></div></a>
+                    </div>
+                    <div class="grid-item krajobraz">
+                        <a href="https://picsum.photos/seed/k2/1800/1200" data-title="Krajobraz F" data-camera="Sony A7 IV" data-lens="FE 16-35mm f/2.8 GM" data-settings="f/9, 1/200s, ISO 100"><img src="https://picsum.photos/seed/k2/600/400" alt="Zielone wzgórza i rzeka"><div class="grid-item-overlay"><h3>Krajobraz F</h3></div></a>
+                    </div>
+                    <div class="grid-item moda">
+                        <a href="https://picsum.photos/seed/m3/1200/1800" data-title="Czerwień Kontrastu" data-camera="Sony A7R V" data-lens="FE 85mm f/1.4 GM" data-settings="f/1.8, 1/1000s, ISO 100"><img src="https://picsum.photos/seed/m3/400/600" alt="Kobieta w czerwonej sukience"><div class="grid-item-overlay"><h3>Czerwień Kontrastu</h3></div></a>
+                    </div>
+                    <div class="grid-item portret">
+                        <a href="https://picsum.photos/seed/p3/1800/1200" data-title="Weteran Czasu" data-camera="Leica M11" data-lens="Summicron-M 35mm f/2" data-settings="f/2.8, 1/125s, ISO 200"><img src="https://picsum.photos/seed/p3/600/400" alt="Portret starszego mężczyzny"><div class="grid-item-overlay"><h3>Weteran Czasu</h3></div></a>
+                    </div>
+                    <div class="grid-item krajobraz">
+                        <a href="https://picsum.photos/seed/k3/1800/1200" data-title="Islandzki Spokój" data-camera="Canon EOS R5" data-lens="RF 15-35mm f/2.8L" data-settings="f/13, 1/160s, ISO 100"><img src="https://picsum.photos/seed/k3/600/400" alt="Wodospad na Islandii"><div class="grid-item-overlay"><h3>Islandzki Spokój</h3></div></a>
+                    </div>
+                    <div class="grid-item moda">
+                        <a href="https://picsum.photos/seed/m4/1200/1800" data-title="Nocne Światła" data-camera="Nikon Z8" data-lens="Nikkor Z 50mm f/1.2 S" data-settings="f/1.2, 1/100s, ISO 800"><img src="https://picsum.photos/seed/m4/400/600" alt="Nocna sesja modowa"><div class="grid-item-overlay"><h3>Nocne Światła</h3></div></a>
+                    </div>
+                    <div class="grid-item portret">
+                        <a href="https://picsum.photos/seed/p4/1200/1800" data-title="Geometria Twarzy" data-camera="Sony A7 IV" data-lens="FE 50mm f/1.2 GM" data-settings="f/1.6, 1/250s, ISO 100"><img src="https://picsum.photos/seed/p4/400/600" alt="Portret z cieniami"><div class="grid-item-overlay"><h3>Geometria Twarzy</h3></div></a>
+                    </div>
+                    <div class="grid-item krajobraz">
+                        <a href="https://picsum.photos/seed/k4/1800/1200" data-title="Leśna Ścieżka" data-camera="Fujifilm X-T5" data-lens="XF 16-55mm f/2.8" data-settings="f/4.0, 1/80s, ISO 400"><img src="https://picsum.photos/seed/k4/600/400" alt="Ścieżka w lesie"><div class="grid-item-overlay"><h3>Leśna Ścieżka</h3></div></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-me-section content-section">
+            <div class="container about-me-container">
+                <div class="about-me-image-wrapper fade-in">
+                    <img src="https://picsum.photos/seed/artist/600/600" alt="Zdjęcie autora, Alex">
+                </div>
+                <div class="about-me-content fade-in">
+                    <h2 class="section-title">Opowiadam historie obiektywem.</h2>
+                    <p>Witaj. Nazywam się Alex i jestem fotografem z pasji i zawodu. Dla mnie fotografia to coś więcej niż tylko obrazy – to sposób na zatrzymanie ulotnych chwil, prawdziwych emocji i cichych historii, które kryją się w codzienności. Moim celem jest tworzenie kadrów, które nie tylko cieszą oko, ale także poruszają duszę i zostają w pamięci na długo.</p>
+                    <p>Pracuję, łącząc artystyczną wizję z techniczną precyzją, aby każda sesja była unikalnym doświadczeniem, a jej efekt – autentyczną opowieścią o Tobie.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section content-section">
+            <div class="container">
+                <h2 class="section-title">Napiszmy historię razem.</h2>
+                <p>Masz pomysł na sesję lub projekt? Chcesz stworzyć coś wyjątkowego? Skontaktuj się ze mną.</p>
+                <a href="mailto:kontakt@fotogoats.pl" class="cta-button">kontakt@fotogoats.pl</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <a href="#hero" class="footer-logo-link">
+                <h3 class="logo">foto<span class="logo-accent">goats</span></h3>
+            </a>
+            <div class="footer-nav">
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.behance.net" target="_blank">Behance</a>
+            </div>
+            <p>© <span id="current-year"></span> fotogoats. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="portfolio-lightbox">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <div class="lightbox-image-wrapper">
+                <img src="" alt="Powiększone zdjęcie z portfolio" id="lightbox-img">
+            </div>
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <ul>
+                    <li><i class="fas fa-camera"></i> <span id="lightbox-camera"></span></li>
+                    <li><i class="fas fa-bullseye"></i> <span id="lightbox-lens"></span></li>
+                    <li><i class="fas fa-cog"></i> <span id="lightbox-settings"></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
