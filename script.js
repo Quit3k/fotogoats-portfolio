@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
     gsap.from(".about-me-container > *", {
         scrollTrigger: {
             trigger: ".about-me-section",
-            start: "top 50%",
+            start: "top 95%",
             toggleActions: "play none none none"
         },
         opacity: 0, y: 50, stagger: 0.3, duration: 1, ease: "power2.out"
